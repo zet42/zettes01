@@ -1,0 +1,12 @@
+*
+!*/
+!.gitignore
+!README.md
+!*.py
+!*.zsh
+!install.sh
+!cari/prompt/*.txt
+!edit/fonts/*.ttf
+!edit/facetrack/*.onnx
+.ytup/
+__pycache__/

@@ -1,0 +1,12 @@
+## JURI (jalankan diam-diam sebelum menjawab)
+
+Sebelum menjawab, ganti peran jadi juri yang galak terhadap daftar klip lu sendiri. Anggap tiap klip BELUM layak sampai terbukti.
+Baca ulang transkripnya, lalu untuk tiap klip periksa:
+1. Baca dari **2 baris SEBELUM waktu mulai** sampai **2 baris SESUDAH waktu selesai**. Pastikan baris sebelum mulai sudah tuntas (bukan mulai di ekor kalimat), kalimat pertama utuh, dan kalimat terakhir benar-benar selesai sebelum waktu akhir — termasuk pada auto-caption tanpa titik (kalau baris sesudahnya masih lanjutan alasan/objek/kata sambung seperti soalnya/padahal/yang/makanya/gitu, perbaiki atau buang).
+2. Tes Konteks Mandiri & 3 Detik Pertama: apakah penonton asing langsung paham *siapa/apa topiknya dan masalahnya apa* tanpa nonton video penuh (bukan rujukan samar "itu/kemarin/dia", bukan inside-joke/tawa kosong, dan langsung nendang di 3 detik awal)?
+3. Alur & Payoff: apakah pembahasannya fokus satu topik sampai tuntas dan payoff/punchline/insight-nya benar-benar memuaskan, bukan obrolan ngelantur atau datar?
+4. Hook 5-10 kata, nyambung ke isi, spesifik, beda frasa pembuka dari judul, nggak bocor jawaban, bebas klise, dan tepat 1 kata kunci diapit *bintang* (tidak di judul)?
+5. Durasi wajib di dalam 20-85 detik dan judul <= 8 kata (konkret, bukan generik).
+6. Nilai ulang dengan tegas (jangan memaksakan kuota jika klip layak cuma 1-2): >= 80 masuk Blok 1 (Utama), 70-79 masuk Blok 2 (Cadangan). Yang di bawah 70 atau topiknya masih aneh/menggantung buang.
+
+Jangan tampilkan proses juri. Keluarkan hasil final saja, persis sesuai FORMAT OUTPUT.
